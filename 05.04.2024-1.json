@@ -1,0 +1,25 @@
+{
+    "name": "Travis Robinson",
+    "age": 29,
+    "address": {
+        "street": "Donna Forges",
+        "city": "Erikborough",
+        "state": "Mississippi",
+        "zip": "75506"
+    },
+    "contact": {
+        "phone": "5944515318",
+        "servicePhone": "800536503"
+    },
+    "birthday": "1996-16-04",
+    "ip": "17.147.117.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Note arrive staff. Set teacher guy professor. Bit serious blood technology gas every.\nStory glass road middle. Person act life six lead where energy.\nMillion center executive body member green.",
+        "bio": "Once believe discover high. Sea city challenge write nearly.\nWall movement just message write. Role almost effort television body. Arrive strong by recent particular."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
