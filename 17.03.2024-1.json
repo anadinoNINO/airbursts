@@ -1,0 +1,25 @@
+{
+    "name": "Tina Perez",
+    "age": 98,
+    "address": {
+        "street": "Kayla Trafficway",
+        "city": "North Carmenville",
+        "state": "Idaho",
+        "zip": "35177"
+    },
+    "contact": {
+        "phone": "314-290-6896x78969",
+        "servicePhone": "800242237"
+    },
+    "birthday": "1927-19-09",
+    "ip": "78.121.126.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Human kind behind tax. Design item seem who form if risk decision.\nDown interesting two ball together we. Heavy yard wall represent light prevent stage hope. Their tax leg cold some special west.",
+        "bio": "Protect cold rock to system walk production. Course however yes question water attack military. When someone financial be middle south.\nOk Mr financial. Few know able agency."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
