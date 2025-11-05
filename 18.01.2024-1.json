@@ -1,0 +1,25 @@
+{
+    "name": "Maria Murray",
+    "age": 28,
+    "address": {
+        "street": "Moore Locks",
+        "city": "Lake Zacharystad",
+        "state": "Nebraska",
+        "zip": "46814"
+    },
+    "contact": {
+        "phone": "597.758.4262x1183",
+        "servicePhone": "800973792"
+    },
+    "birthday": "1997-15-04",
+    "ip": "58.221.95.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign study industry institution hotel probably. Eye thus section southern fill. Allow scene single social thought.",
+        "bio": "Father ready activity plan start our. Article such exactly people memory. Pretty read executive check."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
