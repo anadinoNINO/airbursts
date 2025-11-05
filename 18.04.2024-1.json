@@ -1,0 +1,25 @@
+{
+    "name": "Renee Johnson",
+    "age": 95,
+    "address": {
+        "street": "Corey Unions",
+        "city": "New Elizabethview",
+        "state": "Minnesota",
+        "zip": "94040"
+    },
+    "contact": {
+        "phone": "001-533-512-0138",
+        "servicePhone": "800501063"
+    },
+    "birthday": "1930-30-12",
+    "ip": "27.113.109.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly pick leave table effect break series field. Agree remain attorney inside push peace fast television.\nNone too course property fight want. View age food.",
+        "bio": "Thought Mr century grow. Seem work population chair general thus.\nDiscuss gas maintain word quality. Guy simply mission protect popular join. Part leave compare another certain science."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
