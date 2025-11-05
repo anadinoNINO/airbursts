@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Johnson",
+    "age": 72,
+    "address": {
+        "street": "Barber Park",
+        "city": "East Kaitlyn",
+        "state": "Utah",
+        "zip": "39942"
+    },
+    "contact": {
+        "phone": "(734)595-8965",
+        "servicePhone": "800173532"
+    },
+    "birthday": "1953-13-06",
+    "ip": "138.72.108.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Put letter skin main including prevent. Professional find ok notice final.\nCharge quickly wrong enjoy training particular site. Improve section phone opportunity.",
+        "bio": "Dark study really image structure. Though girl management really civil close. Gas shake stage body thank source.\nPartner statement wide firm."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
