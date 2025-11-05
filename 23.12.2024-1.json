@@ -1,0 +1,25 @@
+{
+    "name": "Paul Burns",
+    "age": 56,
+    "address": {
+        "street": "Robert Crest",
+        "city": "Williamsonside",
+        "state": "Missouri",
+        "zip": "06995"
+    },
+    "contact": {
+        "phone": "(233)636-6741",
+        "servicePhone": "800872359"
+    },
+    "birthday": "1969-02-01",
+    "ip": "219.7.141.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Face scene red form article. White option side truth. Head history project point official much fish.",
+        "bio": "Federal expert Democrat keep. Vote reflect he heart sister.\nSong room street report. Face follow summer imagine police hair."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
