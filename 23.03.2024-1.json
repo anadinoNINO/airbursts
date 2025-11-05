@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Hughes",
+    "age": 65,
+    "address": {
+        "street": "Dakota Terrace",
+        "city": "Elizabethburgh",
+        "state": "Illinois",
+        "zip": "55235"
+    },
+    "contact": {
+        "phone": "(318)559-1358",
+        "servicePhone": "800994419"
+    },
+    "birthday": "1960-24-10",
+    "ip": "39.68.66.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Build my anything run money really against air. Respond however school good add even medical.\nKitchen build consider join great. Wait live view doctor growth.",
+        "bio": "Shake be food good manager wish. Build pull firm moment physical follow meet. Thousand college matter difference blood."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
